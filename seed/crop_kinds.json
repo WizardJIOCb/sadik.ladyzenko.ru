@@ -1,0 +1,85 @@
+[
+  {
+    "id": "tomato",
+    "title": "Томат",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "medium", "skipIfRainMm": 5, "hotDayTempC": 28 },
+      "frostSensitive": true,
+      "pasynkovanie": { "enabled": true, "startDaysAfterPlant": 10, "repeatDays": 7 },
+      "ventilation": { "greenhouseOnly": true, "hotDayTempC": 26 },
+      "fertilize": { "firstDaysAfterPlant": 14, "repeatDays": 14 },
+      "daysToMaturity": 110
+    }
+  },
+  {
+    "id": "cucumber",
+    "title": "Огурец",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "high", "skipIfRainMm": 6, "hotDayTempC": 27 },
+      "frostSensitive": true,
+      "fertilize": { "firstDaysAfterPlant": 10, "repeatDays": 10 },
+      "daysToMaturity": 55
+    }
+  },
+  {
+    "id": "pepper",
+    "title": "Перец",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "medium", "skipIfRainMm": 5, "hotDayTempC": 28 },
+      "frostSensitive": true,
+      "fertilize": { "firstDaysAfterPlant": 14, "repeatDays": 14 },
+      "daysToMaturity": 120
+    }
+  },
+  {
+    "id": "potato",
+    "title": "Картофель",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "medium", "skipIfRainMm": 8, "hotDayTempC": 29 },
+      "frostSensitive": false,
+      "hilling": { "firstDaysAfterEmergence": 12, "repeatDays": 14 },
+      "daysToMaturity": 95
+    }
+  },
+  {
+    "id": "strawberry",
+    "title": "Клубника",
+    "defaultParams": {
+      "kindCategory": "berry",
+      "water": { "need": "medium", "skipIfRainMm": 6, "hotDayTempC": 28 },
+      "frostSensitive": true,
+      "mulch": { "recommended": true }
+    }
+  },
+  {
+    "id": "onion",
+    "title": "Лук",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "low", "skipIfRainMm": 8, "hotDayTempC": 30 },
+      "daysToMaturity": 90
+    }
+  },
+  {
+    "id": "carrot",
+    "title": "Морковь",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "medium", "skipIfRainMm": 7, "hotDayTempC": 30 },
+      "daysToMaturity": 90
+    }
+  },
+  {
+    "id": "cabbage",
+    "title": "Капуста",
+    "defaultParams": {
+      "kindCategory": "vegetable",
+      "water": { "need": "high", "skipIfRainMm": 7, "hotDayTempC": 27 },
+      "daysToMaturity": 90
+    }
+  }
+]

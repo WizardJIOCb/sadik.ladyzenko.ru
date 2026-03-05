@@ -1,0 +1,31 @@
+[
+  {
+    "id": "template_basic_6beds",
+    "title": "Базовый участок: 6 грядок",
+    "description": "Простой старт: 6 грядок + компост + дорожка.",
+    "canvas": { "widthM": 20, "heightM": 12, "gridStepM": 0.5, "snapToGrid": true },
+    "objects": [
+      { "type": "bed", "name": "Грядка 1", "xM": 2, "yM": 2, "wM": 6, "hM": 1.2, "stylePreset": "bed_default" },
+      { "type": "bed", "name": "Грядка 2", "xM": 2, "yM": 3.6, "wM": 6, "hM": 1.2, "stylePreset": "bed_default" },
+      { "type": "bed", "name": "Грядка 3", "xM": 2, "yM": 5.2, "wM": 6, "hM": 1.2, "stylePreset": "bed_default" },
+      { "type": "bed", "name": "Грядка 4", "xM": 10, "yM": 2, "wM": 6, "hM": 1.2, "stylePreset": "bed_default" },
+      { "type": "bed", "name": "Грядка 5", "xM": 10, "yM": 3.6, "wM": 6, "hM": 1.2, "stylePreset": "bed_default" },
+      { "type": "bed", "name": "Грядка 6", "xM": 10, "yM": 5.2, "wM": 6, "hM": 1.2, "stylePreset": "bed_default" },
+      { "type": "compost", "name": "Компост", "xM": 17, "yM": 9, "wM": 2, "hM": 2, "stylePreset": "compost_default" },
+      { "type": "path", "name": "Дорожка", "xM": 0.5, "yM": 7.5, "wM": 19, "hM": 0.8, "stylePreset": "path_default" }
+    ]
+  },
+  {
+    "id": "template_greenhouse_4beds",
+    "title": "Теплица: 4 грядки",
+    "description": "Теплица + 4 грядки внутри, подходит под высокорослые культуры.",
+    "canvas": { "widthM": 10, "heightM": 6, "gridStepM": 0.25, "snapToGrid": true },
+    "objects": [
+      { "type": "greenhouse", "name": "Теплица", "xM": 1, "yM": 1, "wM": 8, "hM": 4, "stylePreset": "greenhouse_default" },
+      { "type": "bed", "name": "Грядка Т1", "xM": 1.5, "yM": 1.5, "wM": 3.5, "hM": 0.9, "stylePreset": "bed_greenhouse" },
+      { "type": "bed", "name": "Грядка Т2", "xM": 1.5, "yM": 2.7, "wM": 3.5, "hM": 0.9, "stylePreset": "bed_greenhouse" },
+      { "type": "bed", "name": "Грядка Т3", "xM": 5.0, "yM": 1.5, "wM": 3.5, "hM": 0.9, "stylePreset": "bed_greenhouse" },
+      { "type": "bed", "name": "Грядка Т4", "xM": 5.0, "yM": 2.7, "wM": 3.5, "hM": 0.9, "stylePreset": "bed_greenhouse" }
+    ]
+  }
+]

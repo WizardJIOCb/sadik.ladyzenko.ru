@@ -1,0 +1,102 @@
+[
+  {
+    "id": "water_skip_if_rain_24h",
+    "title": "Полив: пропустить, если скоро дождь",
+    "description": "Если в ближайшие 24 часа ожидаются осадки выше порога — советует перенести/пропустить полив.",
+    "appliesToKinds": [],
+    "targetTypes": ["plan", "bed", "planting", "kind"],
+    "severityDefault": "info",
+    "enabledByDefault": true,
+    "defaultConfig": { "hoursAhead": 24, "rainMmThreshold": 5, "createReminderByDefault": false }
+  },
+  {
+    "id": "water_suggest_if_hot_and_dry",
+    "title": "Полив: напомнить в жару без дождей",
+    "description": "Если жарко и в ближайшие 24ч осадков почти нет — совет проверить влажность/полить.",
+    "appliesToKinds": ["tomato", "cucumber", "pepper", "strawberry", "cabbage"],
+    "targetTypes": ["kind", "bed", "planting"],
+    "severityDefault": "warn",
+    "enabledByDefault": true,
+    "defaultConfig": { "hoursAhead": 24, "maxTempC": 28, "rainMmMax": 1, "createReminderByDefault": true }
+  },
+  {
+    "id": "frost_alert_night",
+    "title": "Заморозки: предупредить ночью",
+    "description": "Если прогнозируется низкая ночная температура — предупредить об укрытии/защите.",
+    "appliesToKinds": ["tomato", "cucumber", "pepper", "strawberry"],
+    "targetTypes": ["plan", "kind", "bed", "planting"],
+    "severityDefault": "urgent",
+    "enabledByDefault": true,
+    "defaultConfig": { "minTempC": 2, "hoursAhead": 36, "createReminderByDefault": true }
+  },
+  {
+    "id": "greenhouse_ventilate_if_hot",
+    "title": "Теплица: проветривание при жаре",
+    "description": "Если в теплице выращиваются культуры и завтра жарко — напомнить проветрить.",
+    "appliesToKinds": ["tomato", "cucumber", "pepper"],
+    "targetTypes": ["object", "plan", "kind"],
+    "severityDefault": "info",
+    "enabledByDefault": true,
+    "defaultConfig": { "maxTempC": 26, "createReminderByDefault": true }
+  },
+  {
+    "id": "spraying_avoid_if_windy_or_rain",
+    "title": "Обработка: не делать при ветре/дожде",
+    "description": "Если планируется обработка — предупредить, что ветер/дождь ухудшат результат.",
+    "appliesToKinds": [],
+    "targetTypes": ["plan", "kind", "bed", "planting"],
+    "severityDefault": "warn",
+    "enabledByDefault": true,
+    "defaultConfig": { "windMps": 7, "rainMmThreshold": 2, "hoursAhead": 12 }
+  },
+  {
+    "id": "fertilize_after_planting_offset",
+    "title": "Подкормка: первая через N дней после высадки",
+    "description": "Авто-напоминание по культуре: первая подкормка через N дней после события plant.",
+    "appliesToKinds": ["tomato", "pepper", "cucumber", "cabbage"],
+    "targetTypes": ["planting"],
+    "severityDefault": "info",
+    "enabledByDefault": true,
+    "defaultConfig": { "daysAfterPlant": 14, "repeatDays": 14, "createReminderByDefault": true }
+  },
+  {
+    "id": "tomato_pasynkovanie_weekly",
+    "title": "Томаты: пасынкование раз в неделю",
+    "description": "Если томаты в стадии роста — напоминать раз в 7 дней о пасынковании.",
+    "appliesToKinds": ["tomato"],
+    "targetTypes": ["kind", "planting", "bed"],
+    "severityDefault": "info",
+    "enabledByDefault": true,
+    "defaultConfig": { "startDaysAfterPlant": 10, "repeatDays": 7, "createReminderByDefault": true }
+  },
+  {
+    "id": "potato_hilling_schedule",
+    "title": "Картофель: окучивание по срокам",
+    "description": "Напоминать об окучивании через N дней после появления всходов.",
+    "appliesToKinds": ["potato"],
+    "targetTypes": ["planting", "kind"],
+    "severityDefault": "info",
+    "enabledByDefault": true,
+    "defaultConfig": { "firstDaysAfterEmergence": 12, "repeatDays": 14, "createReminderByDefault": true }
+  },
+  {
+    "id": "harvest_window_by_days_to_maturity",
+    "title": "Урожай: приближается срок сбора",
+    "description": "На основе daysToMaturity и даты посадки предупреждать о приближении сбора.",
+    "appliesToKinds": ["tomato", "cucumber", "potato", "onion", "carrot", "cabbage", "pepper"],
+    "targetTypes": ["planting", "kind"],
+    "severityDefault": "info",
+    "enabledByDefault": true,
+    "defaultConfig": { "notifyDaysBefore": 10, "createReminderByDefault": false }
+  },
+  {
+    "id": "rainy_period_disease_risk_hint",
+    "title": "Риск болезней: затяжные дожди/сырость",
+    "description": "Если несколько дней подряд дожди — подсказать профилактику.",
+    "appliesToKinds": ["tomato", "cucumber"],
+    "targetTypes": ["kind", "plan", "bed", "planting"],
+    "severityDefault": "warn",
+    "enabledByDefault": true,
+    "defaultConfig": { "daysWindow": 3, "rainMmPerDay": 5, "createReminderByDefault": false }
+  }
+]

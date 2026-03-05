@@ -1,0 +1,97 @@
+[
+  {
+    "id": "anyutin_light",
+    "title": "Anyutin Light",
+    "tokens": {
+      "--bg": "#f6fbf5",
+      "--surface": "#ffffff",
+      "--surface2": "#edf7ed",
+      "--text": "#102015",
+      "--mutedText": "#3d5a46",
+      "--primary": "#2f7d32",
+      "--primaryText": "#ffffff",
+      "--secondary": "#7cb342",
+      "--accent": "#f4c430",
+      "--border": "#d7e7d7",
+      "--success": "#2e7d32",
+      "--warning": "#ed6c02",
+      "--danger": "#d32f2f"
+    }
+  },
+  {
+    "id": "greenhouse_sky",
+    "title": "Greenhouse Sky",
+    "tokens": {
+      "--bg": "#f5fbff",
+      "--surface": "#ffffff",
+      "--surface2": "#e8f4ff",
+      "--text": "#0f1a23",
+      "--mutedText": "#2b4a5e",
+      "--primary": "#1565c0",
+      "--primaryText": "#ffffff",
+      "--secondary": "#2f7d32",
+      "--accent": "#26c6da",
+      "--border": "#d6e8f6",
+      "--success": "#2e7d32",
+      "--warning": "#ef6c00",
+      "--danger": "#d32f2f"
+    }
+  },
+  {
+    "id": "sunny_soil",
+    "title": "Sunny Soil",
+    "tokens": {
+      "--bg": "#fffaf0",
+      "--surface": "#ffffff",
+      "--surface2": "#f9f0dd",
+      "--text": "#241a10",
+      "--mutedText": "#5f4b33",
+      "--primary": "#4caf50",
+      "--primaryText": "#ffffff",
+      "--secondary": "#8d6e63",
+      "--accent": "#ffb300",
+      "--border": "#eadcc7",
+      "--success": "#2e7d32",
+      "--warning": "#ed6c02",
+      "--danger": "#c62828"
+    }
+  },
+  {
+    "id": "forest_night",
+    "title": "Forest Night",
+    "tokens": {
+      "--bg": "#0b1410",
+      "--surface": "#0f1d16",
+      "--surface2": "#13251c",
+      "--text": "#e8f3ec",
+      "--mutedText": "#a5c2b2",
+      "--primary": "#66bb6a",
+      "--primaryText": "#06110b",
+      "--secondary": "#26a69a",
+      "--accent": "#f4c430",
+      "--border": "#1f3a2b",
+      "--success": "#66bb6a",
+      "--warning": "#ffa726",
+      "--danger": "#ef5350"
+    }
+  },
+  {
+    "id": "telegram_clean",
+    "title": "Telegram Clean",
+    "tokens": {
+      "--bg": "#f3f5f7",
+      "--surface": "#ffffff",
+      "--surface2": "#eef2f6",
+      "--text": "#111827",
+      "--mutedText": "#4b5563",
+      "--primary": "#229ed9",
+      "--primaryText": "#ffffff",
+      "--secondary": "#10b981",
+      "--accent": "#f59e0b",
+      "--border": "#dde3ea",
+      "--success": "#10b981",
+      "--warning": "#f59e0b",
+      "--danger": "#ef4444"
+    }
+  }
+]

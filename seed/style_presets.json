@@ -1,0 +1,7 @@
+[
+  { "id": "bed_default", "style": { "fill": "#e7f5e7", "stroke": "#2f7d32", "strokeWidth": 2, "labelColor": "#1b5e20" } },
+  { "id": "bed_greenhouse", "style": { "fill": "#e3f2fd", "stroke": "#1565c0", "strokeWidth": 2, "labelColor": "#0d47a1" } },
+  { "id": "greenhouse_default", "style": { "fill": "rgba(200,230,255,0.35)", "stroke": "#1976d2", "strokeWidth": 2, "labelColor": "#0d47a1" } },
+  { "id": "compost_default", "style": { "fill": "#f3e5ab", "stroke": "#8d6e63", "strokeWidth": 2, "labelColor": "#5d4037" } },
+  { "id": "path_default", "style": { "fill": "#eeeeee", "stroke": "#9e9e9e", "strokeWidth": 1, "labelColor": "#616161" } }
+]

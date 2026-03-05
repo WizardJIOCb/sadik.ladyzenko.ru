@@ -1,0 +1,22 @@
+{
+  "demoUser": { "email": "demo@sadik.ladyzenko.ru", "name": "Demo Sadik" },
+  "garden": {
+    "slug": "demo-anyutin-sadik",
+    "title": "Анютин Садик — Демонстрация",
+    "visibility": "public",
+    "description": "Демо план: грядки + теплица + прогресс + советы."
+  },
+  "plan": {
+    "slug": "season-2026",
+    "title": "Сезон 2026",
+    "widthM": 24,
+    "heightM": 14,
+    "gridStepM": 0.5,
+    "snapToGrid": true,
+    "locationLabel": "Пример локации",
+    "privacyLocation": "hidden",
+    "lat": 55.75,
+    "lon": 37.62,
+    "timezone": "Europe/Moscow"
+  }
+}
